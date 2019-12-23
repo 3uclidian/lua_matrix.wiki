@@ -1,0 +1,13 @@
+```lua
+local m = matrix.new(...)
+```
+# Getters and Setters
+To change and get individual values in a matrix
+### `m:get(row:int, col:int)`
+returns the value at the given position
+### `m:set(row:int, col:int, entry:number)`
+sets the value at the given position
+
+# Other
+### `m:map( func(entry:number, row:int, col:int) )`
+returns a new matrix by passing each entry through `func`. (func must return a number or map will error)
