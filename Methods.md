@@ -11,3 +11,6 @@ sets the value at the given position
 # Other
 ### `m:map( func(entry:number, row:int, col:int) )`
 returns a new matrix by passing each entry through `func`. (func must return a number or map will error)
+
+### `m:schur(n:matrix)`
+returns the [schur (or Hadamard) product](https://en.wikipedia.org/wiki/Hadamard_product_(matrices)) of `m` and `n`. (component-wise multiplication)
