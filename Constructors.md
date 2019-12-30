@@ -8,6 +8,9 @@ Creates a zero matrix of the given size.
 ### `matrix.new(entries:table, rows:int)`
 Takes the given table and turns it into a matrix with the given amount of rows.
 
+### `matrix.new(cols:int, entries:table)`
+Takes the given table and turns it into a matrix with the given amount of columns.
+
 ### `matrix.new(entries:table:table)`
 Takes a table of tables and turns it into a matrix
 
